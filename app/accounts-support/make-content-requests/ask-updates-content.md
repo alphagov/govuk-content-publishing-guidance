@@ -135,7 +135,7 @@ If more than one subject matter expert reviews the content, you’ll need to co-
 
 You can only submit a response through Fact Check Manager.  
 
-A GDS content designer will review your comments and make any necessary changes. They will let you know when the content has been published.   
+A GDS content designer will review your comments and make any necessary changes. They'll let you know when the content has been published.   
 
 ### If you asked for new or updated Welsh mainstream content
 
