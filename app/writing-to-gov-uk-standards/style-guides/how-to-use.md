@@ -27,6 +27,7 @@ Check the following style guides:
 
 Other government style guides include:
 
+- [Department for Environment, Food and Rural Affairs (Defra) style guide](https://digital.defra.gov.uk/content/defra-style-guide)
 - [Department for Education (DfE) style guide](https://design.education.gov.uk/content-design/style-guide)
 - [HM Revenue and Customs (HMRC) content style guide](https://design.tax.service.gov.uk/hmrc-content-style-guide/)
 - [Home Office content style guide](https://design.homeoffice.gov.uk/design-and-content/content/content-style-guide)
