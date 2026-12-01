@@ -10,6 +10,12 @@ lastUpdated:
 
 This page sets out all recent major updates to the GOV.UK content and publishing guidance.
 
+## December 2026
+
+| Date | Section | Update |
+| --------- | ----------- | ----------- |
+| 2 December | [Write effective links](/writing-to-gov-uk-standards/writing-guidelines/add-links/) | Added new guidance that links should be added to the end of sentences and paragraphs.
+
 ## November 2026
 
 | Date | Section | Update |
