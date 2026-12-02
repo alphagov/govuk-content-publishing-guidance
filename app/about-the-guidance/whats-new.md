@@ -10,6 +10,12 @@ lastUpdated:
 
 This page sets out all recent major updates to the GOV.UK content and publishing guidance.
 
+## December 2026
+
+| Date | Section | Update |
+| --------- | ----------- | ----------- |
+| 2 December | [Send standard content types for review](/publish-update-retire-content/standard-content-types/send-standard-review/) and [Ask for updates to GOV.UK content](accounts-support/make-content-requests/ask-updates-content/)| Added guidance on how to get content fact checked. 
+
 ## November 2026
 
 | Date | Section | Update |
