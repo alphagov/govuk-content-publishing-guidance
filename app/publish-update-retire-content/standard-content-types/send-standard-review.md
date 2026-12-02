@@ -44,5 +44,5 @@ Tell the person who is fact checking the content that they should focus on factu
 
 If there are any inaccuracies in the content, they need to tell you what is wrong and why. 
 
-They also need to state where the error is for example ‘chapter 2, under the ‘How much it costs’ heading’.   
+They also need to state where the error is, for example ‘chapter 2, under the ‘How much it costs’ heading’.   
 
