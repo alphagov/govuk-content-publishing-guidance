@@ -42,6 +42,8 @@ When adding links to your content:
 
 Make sure all links are provided in context, at the point in the content at which they're useful.
 
+Try to add links to the end of sentences or paragraphs. If you do add links in other places, make sure the purpose of the link is clear so users know whether they need to click it.
+
 Do not:
 
 - put all the links together at the bottom of the page
