@@ -133,7 +133,7 @@ You’ll be given a deadline for returning your fact check response - this is us
 
 If more than one subject matter expert reviews the content, you’ll need to co-ordinate their comments into a single response.  
 
-After you submit your fact check response, a GDS content designer will review your comments and make any necessary changes. They'll let you know when the content has been published.   
+After you submit your response, a GDS content designer will review your comments and make any necessary changes. They'll let you know when the content has been published.   
 
 ### If you asked for new or updated Welsh mainstream content
 
