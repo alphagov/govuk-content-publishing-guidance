@@ -8,7 +8,7 @@ includeInBreadcrumbs: true
 eleventyExcludeFromCollections: false
 inverseMasthead: true
 whatsNewDate: 2 December 2026
-whatsNewHeadline: Added new guidance that links should be added to the end of sentences and paragraphs
+whatsNewHeadline: Added guidance on how to get content fact checked
 whatsNew: Read more about [recent changes to the guidance](/about-the-guidance/whats-new/).
 gridItems:
   - title: A to Z style guide

@@ -125,6 +125,16 @@ If you’re asking for a new Welsh version of existing mainstream content, your 
 - the content allows an end-to-end journey in Welsh – in particular, to a Welsh language government service, offering offline support for Welsh language users if needed
 - there’s evidence people in Wales are using a central government service
 
+### If you need to fact check the changes
+
+You’ll get an email from GDS with 2 links: one to review the changes and another to submit a fact check response.  
+
+You’ll be given a deadline for returning your fact check response - this is usually 5 days.  
+
+If more than one subject matter expert reviews the content, you’ll need to co-ordinate their comments into a single response.  
+
+After you submit your response, a GDS content designer will review your comments and make any necessary changes. They'll let you know when the content has been published.   
+
 ### If you asked for new or updated Welsh mainstream content
 
 GDS will copy your Welsh language team into the Zendesk ticket to create and upload the translation if you’re from one of these organisations:
