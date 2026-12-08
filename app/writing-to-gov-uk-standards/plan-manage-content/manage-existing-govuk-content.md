@@ -101,7 +101,7 @@ Your organisation will usually need to be tagged to a page to make changes to it
 
 If the page is also tagged to other organisations, you should contact their content teams. You can decide together how to work on the changes.
 
-If the page is tagged to other organisations and not yours, contact their contact teams and ask them to work on the changes.
+If the page is tagged to other organisations and not yours, contact their content teams and ask them to work on the changes.
 
 [Ask GDS for help](https://support.publishing.service.gov.uk/content_advice/content_design_help_request/new) if you need contact information for other content teams.
 
