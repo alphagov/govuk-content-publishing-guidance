@@ -10,13 +10,13 @@ redirect_from: /accounts-support/get-content-advice/get-content-service-review/
 lastUpdated:
 ---
 
-If your department has built a new service, it will need a start point on GOV.UK. 
+If your department has built a new service, it will need a content review before the beta and live assessments. 
 
-If the service will be linked to from a mainstream page, the Government Digital Service (GDS) needs to review the content. 
+If the service will have a start point on a mainstream page, the Government Digital Service (GDS) needs to review the content.   
 
-GDS need to do a content review before the beta and live assessments.   
+If the start point will be from a Whitehall page, ask your organisation’s GOV.UK content team (or people responsible for publishing on GOV.UK) to review the content.
 
-If the service will be linked to from a Whitehall page, ask your organisation’s GOV.UK content team (or people responsible for publishing on GOV.UK) to review the content.  
+You can [read more about start points](https://www.gov.uk/service-manual/service-assessments/get-your-service-on-govuk) in the Service Manual.
 
 ## How to ask GDS for a service content review
 
