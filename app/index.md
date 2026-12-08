@@ -8,7 +8,7 @@ includeInBreadcrumbs: true
 eleventyExcludeFromCollections: false
 inverseMasthead: true
 whatsNewDate: 8 December 2026
-whatsNewHeadline: Updated guidance on service content reviews
+whatsNewHeadline: Updated guidance on when you need a service content review
 whatsNew: Read more about [recent changes to the guidance](/about-the-guidance/whats-new/).
 gridItems:
   - title: A to Z style guide
