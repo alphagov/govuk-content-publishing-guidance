@@ -56,7 +56,7 @@ You will need to fill in all of these fields, as well as selecting the ‘Nation
 
 ### Title 
 
-Titles must be unique and cannot be changed once published. They do not need a full stop. When you save your page this will become its ‘slug’, which users will see as the last section of the page URL. 
+When you save your page the title will become its ‘slug’, which users will see as the last section of the page URL. If you edit an existing mini site and update the title, you're given the option to keep the URL the same or update it to match the title. 
 
 There’s more guidance on [writing good titles](/writing-to-gov-uk-standards/writing-guidelines/clear-titles).  
 
@@ -94,7 +94,7 @@ To add a child page:
 
 1. Select the ‘Child pages’ tab.  
 2. Select ‘Add new child page’. 
-3. Add a title, summary and body text. The name of the mini site will automatically appear above the title, so do not repeat this. 
+3. Add a title, summary and body text. 
 4. Update the settings of the child page like you've done for the landing page. You can add different lead or supporting organisations to the landing page. The schedule and review settings can also be different to the landing page. 
 5. Select 'Save' when you're done. 
 
