@@ -10,6 +10,8 @@ description: Learn how to publish, update or retire corporate information pages.
 lastUpdated:
 ---
 
+[[toc]]
+
 Corporate information pages explain different things about how a government organisation works, such as its:
 
 * governance
