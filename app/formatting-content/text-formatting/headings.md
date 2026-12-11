@@ -33,3 +33,32 @@ Do not skip heading levels when moving from a higher level to a lower level, for
 
 This means an H2 needs to come before an H3 and an H3 needs to come before an H4.
 
+## If you’re creating a HTML attachment 
+
+H2s and H3s will be numbered automatically once the attachment is published. For example, if you use these headings: 
+
+``` 
+## Apples
+
+### Red apples
+
+### Green apples
+
+## Oranges
+``` 
+
+They will turn into: 
+
+``` 
+1. Apples
+
+1.1 Red apples
+
+1.2 Green apples
+
+2. Oranges
+``` 
+
+If you do not want numbering or you want to number headings in your own way, tick the ‘Use manually numbered headings’ box when you’re editing the attachment. 
+
+Only H2s will show in the ‘Contents’ sidebar of the attachment. 

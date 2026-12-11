@@ -11,7 +11,9 @@ lastUpdated:
 
 After you've chosen an [appropriate file type and file name](/formatting-content/attachments/choose-attachment-type-name/), make sure your attachment is accessible and has all the necessary information.
 
-For all attachments, follow the [guidance on publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents).
+For HTML attachments, read the [text formatting guidance](/formatting-content/text-formatting/).
+
+For non-HTML attachments, read the [section on making non-HTML documents accessible in the guidance on publishing accessible documents](https://www.gov.uk/guidance/publishing-accessible-documents#making-non-html-documents-accessible).
 
 There's additional guidance if you're attaching:
 
@@ -22,7 +24,7 @@ There's additional guidance if you're attaching:
 
 ## If you want a CSV file that can be previewed
 
-CSV files can be previewed on GOV.UK if you format them correctly. The preview will show the first 1,000 rows and 50 columns. Users can view it by selecting 'view online'.
+CSV files can be previewed on GOV.UK if you format them correctly. The preview will show the first 1,000 rows and 50 columns. Users can view it by selecting 'View online'.
 
 If you want it to be previewable, the CSV file should:
 
