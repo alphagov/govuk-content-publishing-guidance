@@ -3,7 +3,7 @@ layout: landing-page
 sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Standard content types
-order: 16
+order: 17
 title: Manage content in history mode 
 description: Learn how to make changes to content in history mode or remove history mode completely.
 redirect_from: /accounts-support/make-content-requests/ask-history-mode/
