@@ -10,6 +10,8 @@ description: Learn how to publish, update or retire corporate information pages.
 lastUpdated:
 ---
 
+[[toc]]
+
 Corporate information pages explain different things about how a government organisation works, such as its:
 
 * governance
@@ -51,6 +53,9 @@ Select the ‘Attachments’ tab at the top of the page. You can add, edit or de
 
 You can upload up to 500MB of attachments at one time. If you want to upload a single attachment larger than 500MB, [report a technical fault](https://signon.publishing.service.gov.uk/users/sign_in) to get support.
 
+## Images
+
+{% include 'reusable-content/add-images-not-available.md' %}
 
 ## Types of corporate information you can publish
 
