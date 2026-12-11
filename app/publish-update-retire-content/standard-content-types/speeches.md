@@ -3,7 +3,7 @@ layout: landing-page
 sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Standard content types
-order: 9
+order: 10
 title: Speeches
 description: Learn when to use the speech content type, including for transcripts, speaking notes and statements to Parliament.
 lastUpdated:

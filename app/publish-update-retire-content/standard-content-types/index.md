@@ -18,6 +18,7 @@ Some content types on GOV.UK have similar processes for how you'll create, updat
 * detailed guides
 * document collections
 * fatality notices
+* mini sites
 * news articles
 * publications
 * speeches

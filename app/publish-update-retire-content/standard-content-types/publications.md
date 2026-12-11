@@ -3,7 +3,7 @@ layout: landing-page
 sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Standard content types
-order: 8
+order: 9
 title: Publications
 description: Learn when to use the publication content type, including for corporate reports, FOI releases, forms, guidance, policy papers, research, and transparency data.
 lastUpdated:
