@@ -74,27 +74,29 @@ You can feature some content not published using Whitehall Publisher, including:
 
 ### Feature content published using Whitehall Publisher
 
-1. On your organisation page, select the 'Features' tab. You can also select the 'Featured Documents' tab on the top menu bar. 
-2. Select the 'Documents' tab (or 'Topical events' tab for a topical event), search for the document or event you want to feature and select the 'Feature' button.
+1. On your organisation page, select the 'Features' tab. You can also select the 'Featured documents' tab on the top menu bar. 
+2. Select the 'GOV.UK content' tab.
+3. Search for the content you want to feature.
+4. Select the 'Feature' link next to the content you want to feature.
 
 ### Feature content not published using Whitehall Publisher
 
-1. On your organisation page, select the 'Features' tab.
-2. Select the 'Non-GOV.UK government links' tab.
+1. On your organisation page, select the 'Features' tab. You can also select the 'Featured documents' tab on the top menu bar.
+2. Select the 'External websites' tab.
 3. Select 'Create new link'.
-4. Complete the title, summary, type and URL fields and click 'Save'.
-5. Select the 'Feature' button next to the external page you'd like to feature.
+4. Complete the title, summary, type and URL fields and select 'Save'.
+5. Select the 'Feature' link next to the external page you would like to feature.
 
 ### Change the order of featured content
 
 1. On your organisation page, select the 'Features' tab.
 2. Select the 'Currently featured' tab and then the 'Reorder documents' link.
-3. Select and drag an item up or down in the list.
-4. When you're done setting the order, click 'Update order'.
+3. Select or drag an item up or down in the list.
+4. When you're done setting the order, select 'Update order'.
 
 ### Unfeature content
 
-1. On your organisation page, select on the 'Features' tab.
+1. On your organisation page, select the 'Features' tab.
 2. Select 'Unfeature' to remove featured content from your organisation page.
 
 ## Featured links
