@@ -183,13 +183,16 @@ Once the content has been tagged to the topical event and published:
 
 ### Feature content not published through Whitehall Publisher 
 
-You can only feature content with a URL ending in: 
+You can feature some content not published using Whitehall Publisher, including:
 
-- gov.uk
-- nhs.uk 
-- royal.uk 
-- victimandwitnessinformation.org.uk 
-- energygovuk.citizenspace.com 
+- blog posts
+- campaigns
+- manuals
+- services
+- job adverts published on Civil Service Jobs
+- NHS content
+- emergency alerts
+- content not on GOV.UK, but with a .gov.uk domain
 
 Once you have a link: 
 
