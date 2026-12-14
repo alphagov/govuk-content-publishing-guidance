@@ -57,8 +57,8 @@ They will turn into:
 1.2 Green apples
 
 2. Oranges
-``` 
+```
 
-If you do not want numbering or you want to number headings in your own way, tick the ‘Use manually numbered headings’ box when you’re editing the attachment. 
+If you do not want numbering, or want to number headings differently, tick the ‘Use manually numbered headings’ box when you’re editing the attachment.
 
-Only H2s will show in the ‘Contents’ sidebar of the attachment. 
+Only H2s will show in the ‘Contents’ sidebar of the attachment.
