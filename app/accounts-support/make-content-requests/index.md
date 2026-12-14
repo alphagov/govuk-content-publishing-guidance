@@ -21,6 +21,7 @@ This guidance covers how to request:
 - a new organisation page
 - a feedback page for a service
 - a change to limited access on drafts
+- an update to a change note
 
 It also covers how to request an exemption from putting your content on GOV.UK.
 
