@@ -209,7 +209,7 @@ You can now edit the attachments and images.
 
 The publication itself should be added as an attachment.
 
-Make sure you've correctly [formatted the attachment](/formatting-content/attachments/) before you upload it.
+Before you upload an attachment, [choose the right file type and name](/formatting-content/attachments/choose-attachment-type-name/) and [prepare the attachment](/formatting-content/attachments/prepare-attachments/).
 
 There are [additional formatting rules if you’re adding or editing an ‘official document’](/formatting-content/attachments/prepare-official-documents/). These are publications that are 'laid before' (presented to) Parliament, for example certain annual reports and accounts.
 

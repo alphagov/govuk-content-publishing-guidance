@@ -14,6 +14,7 @@ This page sets out all recent major updates to the GOV.UK content and publishing
 
 | Date | Section | Update |
 | --------- | ----------- | ----------- |
+| 14 December | [Headings](/formatting-content/text-formatting/headings/) | Added guidance about how headings are automatically numbered in HTML attachments, and how to turn automatic numbering off. |
 | 8 December | [Get a service content review](/accounts-support/get-content-advice/get-service-content-review/) | Updated to explain that services with a mainstream service start point will need a content review before beta and live assessments. |
 | 2 December | [Send standard content types for review](/publish-update-retire-content/standard-content-types/send-standard-review/) and [Ask for updates to GOV.UK content](/accounts-support/make-content-requests/ask-updates-content/)| Added guidance on how to get content fact checked. 
 | 2 December | [Write effective links](/writing-to-gov-uk-standards/writing-guidelines/add-links/) | Added new guidance that links should be added to the end of sentences and paragraphs.

@@ -53,7 +53,7 @@ You can then add a final outcome to explain the government's response to the cal
 6. In the body, add a brief account of what you are asking people about and who the call for evidence is aimed at. Keep it to under 100 words, and do not include the closing date as it's added automatically.
 7. Add an opening and closing date for the call for evidence. You can also add a specific opening and closing time.
 8. If the documents and way of responding are not hosted on GOV.UK, tick 'This call for evidence is held on another website' and include the link.
-9. Add details about the 'Ways to respond'. This could be a link to an online form, an email address, a postal address or a downloadable form. If you're attaching a downloadable form, make sure you've correctly [formatted the attachment](/formatting-content/attachments/).
+9. Add details about the 'Ways to respond'. This could be a link to an online form, an email address, a postal address or a downloadable form. If you're attaching a downloadable form, [choose the right file type and name](/formatting-content/attachments/choose-attachment-type-name/) and [prepare the attachment](/formatting-content/attachments/prepare-attachments/) before you upload it.
 10. Tick the UK nations where the content applies under 'Excluded nations (required)'. If your content does not apply to a nation, you can optionally provide a link to alternative content for users in that nation.
 11. {% include 'reusable-content/limit-access.md' %}
 12. Select the 'Save' button at the bottom of the page.
@@ -67,12 +67,9 @@ Go to the 'Attachments' tab. Your attachments can either be file attachments or 
 
 You can upload up to 500MB of file attachments at one time. If you want to upload a single file larger than 500MB, [report a technical fault](https://support.publishing.service.gov.uk/technical_fault_report/new) to get support.
 
-If you're uploading a file attachment:
+Before you upload an attachment, [choose the right file type and name](/formatting-content/attachments/choose-attachment-type-name/) and [prepare the attachment](/formatting-content/attachments/prepare-attachments/).
 
-- make sure you've correctly [formatted the attachment](/formatting-content/attachments/) before you upload it
-- do not tick 'Attachment is accessible' – this will let users see a box with information about requesting the attachment in an accessible format, like audio or Braille
-
-If you're uploading a HTML attachment, read the [formatting guidance](/formatting-content/) for help.
+If you're uploading a file attachment, do not tick 'Attachment is accessible'. Keeping it unticked will let users see a box with information about requesting the attachment in an accessible format, like audio or Braille.
 
 ### If you're updating a call for evidence
 
@@ -101,18 +98,14 @@ Do not change the original content or documents. They will move to the bottom of
 4. Select the 'Create new edition' button. If a new edition has already been created, select the 'Go to draft' link. You can then select 'Edit draft' or, if you do not want to use this draft, select 'Delete draft' and then select 'Create new edition'.
 5. {% include 'reusable-content/change-notes.md' %}
 6. {% include 'reusable-content/limit-access.md' %}
-
 7. Select the 'Save' button at the bottom of the page.
 8. Select the 'Final outcome' tab at the top of the page. Add a publication date and content to describe the outcome.
 9. Select 'Save'.
 10. Upload any more detailed documents about the outcome as a file or HTML attachment.
 
-If you're uploading a file attachment:
+Before you upload an attachment, [choose the right file type and name](/formatting-content/attachments/choose-attachment-type-name/) and [prepare the attachment](/formatting-content/attachments/prepare-attachments/).
 
-- make sure you've correctly [formatted the attachment](/formatting-content/attachments/) before you upload it
-- do not tick 'Attachment is accessible' – this will let users see a box with information about requesting the attachment in an accessible format, like audio or Braille
-
-If you're uploading a HTML attachment, read the [formatting guidance](/formatting-content/) for help.
+If you're uploading a file attachment, do not tick 'Attachment is accessible'. Keeping it unticked will let users see a box with information about requesting the attachment in an accessible format, like audio or Braille.
 
 Do not attach any documents that will be relevant after the call for evidence is closed, like policy papers or new guidance. Create separate pages for them.
 
