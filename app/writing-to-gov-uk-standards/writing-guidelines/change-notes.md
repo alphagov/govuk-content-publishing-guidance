@@ -74,3 +74,6 @@ Some examples of bad change notes are:
 - 'Updated the collection page to inform users of the name of the publication.'
 - 'Updated to add social media graphics for Twitter and Facebook.'
 - 'Removed broken link.'
+
+>[!NOTE]
+>Once you publish an update, you cannot change or delete a change note. If you've made a mistake, you can [ask for a change note to be updated or deleted](/accounts-support/make-content-requests/ask-change-notes/).
