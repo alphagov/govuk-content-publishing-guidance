@@ -42,4 +42,6 @@ GDS cannot update or delete the change notes that have already been sent out in 
 Users will not get a separate notification that a change note has been updated or deleted.
 
 >[!NOTE] 
->If you want to make sure all old versions of a change note have gone, check The National Archives' [UK Government Web Archive](https://webarchive.nationalarchives.gov.uk/search/result). If they archived a version with the problematic change note, you’ll need to contact them separately to get it removed from public view. 
+>If you want to make sure all old versions of a change note have gone, check The National Archives' [UK Government Web Archive](https://webarchive.nationalarchives.gov.uk/search/result). If they archived a version with the problematic change note, you’ll need to contact them separately to get it removed from public view.
+
+*[GDS]: Government Digital Service
