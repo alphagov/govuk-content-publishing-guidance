@@ -135,6 +135,7 @@ You can use the:
 
 - [document collection content type](/publish-update-retire-content/standard-content-types/document-collections/), if you want to group separate pieces of content on a single page
 - [specialist finder content type](/publish-update-retire-content/other-content-types/specialist-finders/), if it's a large collection of documents that needs a search tool with filtering
+- [mini sites content type](/publish-update-retire-content/standard-content-types/mini-sites), to group content around a landing page and series of child pages relating to a single theme or topic
 - [topical event content type](/publish-update-retire-content/promotional-social/topical-events/), if it's content about government activity around high-profile events or in response to a major crisis
 
 There are other ways to [organise and group content](/writing-to-gov-uk-standards/plan-manage-content/organise-group-govuk-content/) that do not require creating new content, like topic tagging.

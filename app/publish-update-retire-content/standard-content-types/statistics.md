@@ -3,7 +3,7 @@ layout: landing-page
 sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Standard content types
-order: 11
+order: 12
 title: Statistics
 description: Learn when to use the statistics content type, including for statistics announcements.
 lastUpdated:

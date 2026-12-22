@@ -7,8 +7,8 @@ description: Read the standards for digital content and find out how to use the 
 includeInBreadcrumbs: true
 eleventyExcludeFromCollections: false
 inverseMasthead: true
-whatsNewDate: 15 December 2026
-whatsNewHeadline: Added guidance about how to ask for change notes to be updated or deleted
+whatsNewDate: 22 December 2026
+whatsNewHeadline: Added guidance on a new content type, mini sites
 whatsNew: Read more about [recent changes to the guidance](/about-the-guidance/whats-new/).
 gridItems:
   - title: A to Z style guide
